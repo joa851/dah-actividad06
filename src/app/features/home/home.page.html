@@ -1,20 +1,33 @@
 <ion-header [translucent]="true">
-  <ion-toolbar>
-    <ion-title>
-      Blank
-    </ion-title>
+  <ion-toolbar color="primary">
+    <ion-title>Incidencias</ion-title>
   </ion-toolbar>
 </ion-header>
 
-<ion-content [fullscreen]="true">
-  <ion-header collapse="condense">
-    <ion-toolbar>
-      <ion-title size="large">Blank</ion-title>
-    </ion-toolbar>
-  </ion-header>
+<ion-content [fullscreen]="true" class="ion-padding">
+  <div id="intro">
+    <ion-text color="dark">
+      <h2>Reporta incidencias</h2>
+    </ion-text>
+    <ion-text color="medium">
+      <p>
+        Informa de desperfectos y problemas de mantenimiento de forma
+        sencilla. Captura una foto como evidencia visual y registra
+        automáticamente la ubicación para que el equipo de mantenimiento
+        pueda actuar con rapidez.
+      </p>
+    </ion-text>
+  </div>
 
-  <div id="container">
-    <strong>Ready to create an app?</strong>
-    <p>Start with Ionic <a target="_blank" rel="noopener noreferrer" href="https://ionicframework.com/docs/components">UI Components</a></p>
+  <div id="actions">
+    <ion-button expand="block" routerLink="/nueva-incidencia">
+      <ion-icon slot="start" name="add-circle-outline"></ion-icon>
+      Nueva incidencia
+    </ion-button>
+
+    <ion-button expand="block" color="secondary" routerLink="/listado-incidencias">
+      <ion-icon slot="start" name="list-outline"></ion-icon>
+      Ver incidencias
+    </ion-button>
   </div>
 </ion-content>
