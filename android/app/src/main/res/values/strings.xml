@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">actividad03</string>
+    <string name="title_activity_main">actividad03</string>
+    <string name="package_name">es.ual.dah.actividad03</string>
+    <string name="custom_url_scheme">es.ual.dah.actividad03</string>
+</resources>
