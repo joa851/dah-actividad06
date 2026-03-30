@@ -1,10 +1,11 @@
 import { Component } from '@angular/core';
 import {
-  IonHeader, IonToolbar, IonTitle, IonContent, IonButton, IonIcon, IonText,
+  IonHeader, IonToolbar, IonTitle, IonContent,
+  IonButton, IonIcon, IonText,
 } from '@ionic/angular/standalone';
 import { RouterLink } from '@angular/router';
 import { addIcons } from 'ionicons';
-import { addCircleOutline, listOutline } from 'ionicons/icons';
+import { addCircleOutline, listOutline, alertCircleOutline } from 'ionicons/icons';
 
 @Component({
   selector: 'app-home',
@@ -14,6 +15,6 @@ import { addCircleOutline, listOutline } from 'ionicons/icons';
 })
 export class HomePage {
   constructor() {
-    addIcons({ addCircleOutline, listOutline });
+    addIcons({ addCircleOutline, listOutline, alertCircleOutline });
   }
 }
