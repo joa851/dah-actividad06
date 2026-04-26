@@ -5,6 +5,11 @@ import { Geolocation } from '@capacitor/geolocation';
 export class GeolocalizacionService {
 
   async getLocation(): Promise<{ latitud: number; longitud: number; accuracy: number }> {
+    const permission = await Geolocation.requestPermissions();
+    if (permission.location !== 'granted') {
+      throw new Error('Permiso de ubicación denegado');
+    }
+
     const position = await Geolocation.getCurrentPosition();
 
     return {
